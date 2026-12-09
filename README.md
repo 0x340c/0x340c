@@ -1,7 +1,6 @@
-
 ### <img width="8%" alt="Message" src="./Assets/Gif/message.gif">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%239932CA&center=true&vCenter=true&width=680&lines=Hi+there+👋,+I+am+0x340c+Welcome+to+My+Profile!;An+ordinary+person+who+has+escaped+the+low-level+taste!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%239932CA&center=true&vCenter=true&width=680&lines=Hi+there+👋,+I+am+0x340c+Welcome+to+My+Profile!)](https://git.io/typing-svg)
 
 [![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31ruxy3yueruhofkuucaynx6nlqa&cover_image=true&theme=novatorem&show_offline=true&background_color=102457&bar_color_cover=true)](https://open.spotify.com/user/31ruxy3yueruhofkuucaynx6nlqa)
 
@@ -19,23 +18,9 @@
 
 ---
 
-### GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=0x340c&show_icons=true&hide_border=true)
-
 ### Activity Graph
 
 ![0x340c's github activity graph](https://github.com/0x340c/0x340c/blob/output/github-snake.svg)
-
----
-
-### Profile Views
-
-![:ca](https://count.getloli.com/@ca?theme=booru-touhoulat&padding=7&offset=1&align=top&scale=1.0&pixelated=1&darkmode=auto&prefix=34)
-
-<a href="https://info.flagcounter.com/DfqZ">
-  <img width="100%" src="https://s05.flagcounter.com/countxl/DfqZ/bg_FFFFFF/txt_000000/border_CCCCCC/columns_8/maxflags_64/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter">
-</a>
 
 ---
 
